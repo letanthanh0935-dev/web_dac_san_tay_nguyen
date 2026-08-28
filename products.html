@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Danh sách sản phẩm đặc sản Tây Nguyên | Đặc Sản Tây Nguyên</title>
+  <meta name="description" content="Khám phá danh sách sản phẩm đặc sản Tây Nguyên: cà phê Buôn Ma Thuột, mật ong rừng, mắc ca, tiêu Đắk Nông, bơ sáp Đắk Lắk và thổ cẩm truyền thống.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">TN</span>
+      <span class="brand-text">
+        <span class="brand-name">Đặc Sản Tây Nguyên</span>
+        <span class="brand-tagline">Từ cao nguyên đến bàn ăn</span>
+      </span>
+    </a>
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-nav-list" aria-label="Mở menu điều hướng">
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+    </button>
+    <nav class="main-nav" aria-label="Điều hướng chính">
+      <ul class="nav-list" id="main-nav-list">
+        <li><a href="index.html">Trang chủ</a></li>
+        <li><a href="products.html" aria-current="page">Sản phẩm</a></li>
+        <li><a href="product-detail.html">Chi tiết sản phẩm</a></li>
+        <li><a href="contact.html">Liên hệ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Tiêu đề trang -->
+    <section class="section" aria-labelledby="products-title">
+      <div class="section-head">
+        <span class="eyebrow">Sản phẩm</span>
+        <h1 id="products-title">Sản phẩm đặc sản Tây Nguyên</h1>
+        <p class="page-intro">Khám phá những sản vật tiêu biểu của vùng đất Tây Nguyên, được lựa chọn và giới thiệu với mong muốn mang hương vị núi rừng đến gần hơn với mọi gia đình.</p>
+      </div>
+
+      <div class="products-layout">
+
+        <!-- Bộ lọc sản phẩm -->
+        <aside class="filter-aside" aria-labelledby="filter-heading">
+          <h2 id="filter-heading">Bộ lọc sản phẩm</h2>
+
+          <form action="#" method="get">
+            <div class="filter-group">
+              <fieldset>
+                <legend>Danh mục</legend>
+                <label class="filter-option">
+                  <input type="checkbox" name="category" value="coffee">
+                  Cà phê
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" name="category" value="honey">
+                  Mật ong
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" name="category" value="nuts">
+                  Các loại hạt
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" name="category" value="spices">
+                  Gia vị
+                </label>
+              </fieldset>
+            </div>
+
+            <div class="filter-group">
+              <fieldset>
+                <legend>Mức giá</legend>
+                <label class="filter-option">
+                  <input type="radio" name="price" value="under-100">
+                  Dưới 100.000₫
+                </label>
+                <label class="filter-option">
+                  <input type="radio" name="price" value="100-300">
+                  100.000₫ – 300.000₫
+                </label>
+                <label class="filter-option">
+                  <input type="radio" name="price" value="over-300">
+                  Trên 300.000₫
+                </label>
+              </fieldset>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Lọc sản phẩm</button>
+          </form>
+        </aside>
+
+        <!-- Danh sách sản phẩm -->
+        <div>
+          <div class="section-head" style="margin-bottom: var(--space-md);">
+            <h2>Danh sách sản phẩm</h2>
+            <p>Các sản phẩm đặc trưng được lựa chọn từ nhiều vùng của Tây Nguyên.</p>
+          </div>
+
+          <ul class="product-grid">
+
+            <li>
+              <article class="product-card">
+                <div class="product-card__media">
+                  <img src="images/ca-phe-buon-ma-thuot.jpg" alt="Gói cà phê Buôn Ma Thuột rang mộc đóng túi">
+                </div>
+                <div class="product-card__body">
+                  <h3>Cà phê Buôn Ma Thuột</h3>
+                  <p class="product-card__desc">Cà phê đặc sản nổi tiếng với hương thơm đậm đà và vị đặc trưng của vùng đất Buôn Ma Thuột.</p>
+                  <div class="product-card__footer">
+                    <span class="price">180.000₫</span>
+                    <a href="product-detail.html">Xem chi tiết →</a>
+                  </div>
+                </div>
+              </article>
+            </li>
+
+            <li>
+              <article class="product-card">
+                <div class="product-card__media">
+                  <img src="images/mat-ong-rung-tay-nguyen.jpg" alt="Chai mật ong rừng Tây Nguyên nguyên chất">
+                </div>
+                <div class="product-card__body">
+                  <h3>Mật ong rừng Tây Nguyên</h3>
+                  <p class="product-card__desc">Mật ong có vị ngọt tự nhiên, hương thơm đặc trưng từ các loài hoa của núi rừng.</p>
+                  <div class="product-card__footer">
+                    <span class="price">250.000₫</span>
+                    <a href="product-detail.html">Xem chi tiết →</a>
+                  </div>
+                </div>
+              </article>
+            </li>
+
+            <li>
+              <article class="product-card">
+                <div class="product-card__media">
+                  <img src="images/mac-ca-tay-nguyen.jpg" alt="Hạt mắc ca Tây Nguyên đã tách vỏ">
+                </div>
+                <div class="product-card__body">
+                  <h3>Mắc ca Tây Nguyên</h3>
+                  <p class="product-card__desc">Hạt mắc ca có vị béo bùi, giàu dinh dưỡng và được trồng tại vùng đất Tây Nguyên.</p>
+                  <div class="product-card__footer">
+                    <span class="price">320.000₫</span>
+                    <a href="product-detail.html">Xem chi tiết →</a>
+                  </div>
+                </div>
+              </article>
+            </li>
+
+            <li>
+              <article class="product-card">
+                <div class="product-card__media">
+                  <img src="images/tieu-dak-nong.jpg" alt="Hạt tiêu đen Đắk Nông">
+                </div>
+                <div class="product-card__body">
+                  <h3>Tiêu Đắk Nông</h3>
+                  <p class="product-card__desc">Tiêu có vị cay thơm tự nhiên, phù hợp để sử dụng trong nhiều món ăn gia đình.</p>
+                  <div class="product-card__footer">
+                    <span class="price">120.000₫</span>
+                    <a href="product-detail.html">Xem chi tiết →</a>
+                  </div>
+                </div>
+              </article>
+            </li>
+
+            <li>
+              <article class="product-card">
+                <div class="product-card__media">
+                  <img src="images/bo-sap-dak-lak.jpg" alt="Trái bơ sáp Đắk Lắk bổ đôi">
+                </div>
+                <div class="product-card__body">
+                  <h3>Bơ sáp Đắk Lắk</h3>
+                  <p class="product-card__desc">Bơ sáp có phần thịt dẻo, béo và hương vị thơm ngon đặc trưng của Đắk Lắk.</p>
+                  <div class="product-card__footer">
+                    <span class="price">90.000₫</span>
+                    <a href="product-detail.html">Xem chi tiết →</a>
+                  </div>
+                </div>
+              </article>
+            </li>
+
+            <li>
+              <article class="product-card">
+                <div class="product-card__media">
+                  <img src="images/tho-cam-tay-nguyen.jpg" alt="Hoa văn thổ cẩm truyền thống Tây Nguyên">
+                </div>
+                <div class="product-card__body">
+                  <h3>Thổ cẩm Tây Nguyên</h3>
+                  <p class="product-card__desc">Sản phẩm thổ cẩm mang những hoa văn truyền thống và nét đẹp văn hóa của đồng bào Tây Nguyên.</p>
+                  <div class="product-card__footer">
+                    <span class="price">350.000₫</span>
+                    <a href="product-detail.html">Xem chi tiết →</a>
+                  </div>
+                </div>
+              </article>
+            </li>
+
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div>
+          <h4>Đặc Sản Tây Nguyên</h4>
+          <p>Kết nối nông sản cao nguyên với người tiêu dùng cả nước — nguồn gốc rõ ràng, chất lượng nguyên bản.</p>
+        </div>
+        <div>
+          <h4>Điều hướng</h4>
+          <ul>
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="products.html">Sản phẩm</a></li>
+            <li><a href="contact.html">Liên hệ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Liên hệ</h4>
+          <ul>
+            <li><a href="tel:+842623800000">0262 380 0000</a></li>
+            <li><a href="mailto:hello@dacsantaynguyen.vn">hello@dacsantaynguyen.vn</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Địa chỉ</h4>
+          <p>12 Lê Duẩn, TP. Buôn Ma Thuột, Đắk Lắk</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Đặc Sản Tây Nguyên. Bảo lưu mọi quyền.</p>
+        <p>Được xây dựng cùng những nông hộ cao nguyên.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

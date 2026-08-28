@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liên hệ và đặt hàng | Đặc Sản Tây Nguyên</title>
+  <meta name="description" content="Liên hệ Đặc Sản Tây Nguyên để được tư vấn sản phẩm, giải đáp thắc mắc hoặc gửi yêu cầu đặt hàng cà phê, mật ong, mắc ca Tây Nguyên.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">TN</span>
+      <span class="brand-text">
+        <span class="brand-name">Đặc Sản Tây Nguyên</span>
+        <span class="brand-tagline">Từ cao nguyên đến bàn ăn</span>
+      </span>
+    </a>
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-nav-list" aria-label="Mở menu điều hướng">
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+    </button>
+    <nav class="main-nav" aria-label="Điều hướng chính">
+      <ul class="nav-list" id="main-nav-list">
+        <li><a href="index.html">Trang chủ</a></li>
+        <li><a href="products.html">Sản phẩm</a></li>
+        <li><a href="product-detail.html">Chi tiết sản phẩm</a></li>
+        <li><a href="contact.html" aria-current="page">Liên hệ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Giới thiệu -->
+    <section class="section" aria-labelledby="contact-title">
+      <div class="section-head">
+        <span class="eyebrow">Liên hệ</span>
+        <h1 id="contact-title">Liên hệ và đặt hàng</h1>
+        <p class="page-intro">Hãy gửi thông tin cho chúng tôi nếu bạn cần tư vấn về sản phẩm hoặc muốn đặt mua đặc sản Tây Nguyên.</p>
+      </div>
+
+      <div class="contact-layout">
+
+        <!-- Thông tin liên hệ -->
+        <div class="contact-info-card">
+          <h2>Thông tin liên hệ</h2>
+          <p>Chúng tôi sẵn sàng hỗ trợ bạn lựa chọn sản phẩm phù hợp với nhu cầu.</p>
+
+          <address style="font-style: normal; display: flex; flex-direction: column; gap: var(--space-md);">
+            <div class="contact-info-item">
+              <span class="icon" aria-hidden="true">1</span>
+              <div>
+                <h3>Địa chỉ</h3>
+                <p>12 Lê Duẩn, TP. Buôn Ma Thuột, Đắk Lắk</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <span class="icon" aria-hidden="true">2</span>
+              <div>
+                <h3>Email</h3>
+                <p><a href="mailto:contact@dacsantaynguyen.vn">contact@dacsantaynguyen.vn</a></p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <span class="icon" aria-hidden="true">3</span>
+              <div>
+                <h3>Điện thoại</h3>
+                <p><a href="tel:0900000000">0900 000 000</a></p>
+              </div>
+            </div>
+          </address>
+        </div>
+
+        <!-- Form liên hệ -->
+        <div>
+          <h2>Gửi yêu cầu tư vấn</h2>
+
+          <form class="contact-form" action="#" method="post" novalidate>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="fullname">Họ và tên <span class="required-mark" aria-hidden="true">*</span></label>
+                <input type="text" id="fullname" name="fullname" placeholder="Nhập họ và tên" autocomplete="name" required>
+              </div>
+
+              <div class="field">
+                <label for="email">Email <span class="required-mark" aria-hidden="true">*</span></label>
+                <input type="email" id="email" name="email" placeholder="ten@email.com" autocomplete="email" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="phone">Số điện thoại <span class="required-mark" aria-hidden="true">*</span></label>
+                <input type="tel" id="phone" name="phone" placeholder="09xx xxx xxx" autocomplete="tel" required>
+              </div>
+
+              <div class="field">
+                <label for="product">Sản phẩm quan tâm</label>
+                <select id="product" name="product">
+                  <option value="">-- Chọn sản phẩm --</option>
+                  <option value="coffee">Cà phê Buôn Ma Thuột</option>
+                  <option value="honey">Mật ong rừng Tây Nguyên</option>
+                  <option value="macadamia">Mắc ca Tây Nguyên</option>
+                  <option value="pepper">Tiêu Đắk Nông</option>
+                  <option value="avocado">Bơ sáp Đắk Lắk</option>
+                  <option value="brocade">Thổ cẩm Tây Nguyên</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="message">Nội dung liên hệ <span class="required-mark" aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" rows="6" placeholder="Nhập nội dung cần tư vấn..." required></textarea>
+            </div>
+
+            <div class="action-group">
+              <button type="submit" class="btn btn-primary">Gửi yêu cầu</button>
+              <button type="reset" class="btn btn-secondary">Xóa thông tin</button>
+            </div>
+
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div>
+          <h4>Đặc Sản Tây Nguyên</h4>
+          <p>Kết nối nông sản cao nguyên với người tiêu dùng cả nước — nguồn gốc rõ ràng, chất lượng nguyên bản.</p>
+        </div>
+        <div>
+          <h4>Điều hướng</h4>
+          <ul>
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="products.html">Sản phẩm</a></li>
+            <li><a href="contact.html">Liên hệ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Liên hệ</h4>
+          <ul>
+            <li><a href="tel:+842623800000">0262 380 0000</a></li>
+            <li><a href="mailto:hello@dacsantaynguyen.vn">hello@dacsantaynguyen.vn</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Địa chỉ</h4>
+          <p>12 Lê Duẩn, TP. Buôn Ma Thuột, Đắk Lắk</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Đặc Sản Tây Nguyên. Bảo lưu mọi quyền.</p>
+        <p>Được xây dựng cùng những nông hộ cao nguyên.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
